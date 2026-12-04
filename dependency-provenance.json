@@ -3686,8 +3686,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "zizmor-1.32.0.dist-info/METADATA",
-      "installed_metadata_sha256": "91f3701ab85d55e802e0862734a3445dbe0c38bb6444c9250d7b14bccc510d24",
+      "installed_metadata_path": "zizmor-1.33.1.dist-info/METADATA",
+      "installed_metadata_sha256": "9349bbb12cafbe40cf642e56d21eb1dee420f817be9e165d952653c0aefea31a",
       "licence_classifiers": [],
       "licence_expression": null,
       "licence_label": "MIT",
@@ -3697,14 +3697,14 @@
       "requires_python": ">=3.11",
       "role": "direct",
       "source_artifact": {
-        "bytes": 9722222,
-        "filename": "zizmor-1.32.0-py3-none-manylinux_2_28_x86_64.whl",
+        "bytes": 10623554,
+        "filename": "zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "84a6acb975accc13408786a2bd274b572537ca19c933ebbc13e78f3988562071",
-        "url": "https://files.pythonhosted.org/packages/6f/b2/45f4fcb6f428e774750709ecf5320ba6d96393c03b941d9f37a4586f6924/zizmor-1.32.0-py3-none-manylinux_2_28_x86_64.whl"
+        "sha256": "49eb92a95347e7da58c3123e4d5b297dbb6fe8ecc328e9db68df14c08e25e151",
+        "url": "https://files.pythonhosted.org/packages/49/bf/89961bcb9034e7c25af39f6e9d65d37eff9314b49034c2e2bb70ae42d818/zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "e96335c1c1d7375b40b2f9669cbf22fe6ad875a2308567a80763fea7be4f5e56",
-      "version": "1.32.0"
+      "source_metadata_observation_sha256": "0078528d79c947b078edde90dab2c237b4463b2e9514d158500ced985e33172d",
+      "version": "1.33.1"
     }
   ],
   "platform": "linux-x86_64",
@@ -3745,8 +3745,8 @@
       "Makefile": "1ad31bb170af72dc8ec572e5256c8c76d56833d4a7e40ab71d832711243c4610",
       "native-tool-provenance.json": "9773aade70d884f03727111d33f42fd1dc4ede2cc2622b516ab1e8fd458a7499",
       "pyproject.toml": "495d0ef037d5bb401fc8f20ac9e7f6500164d7568266f902c6a4501b4e656a8c",
-      "requirements-dev.in": "e05cd6d95aebaa91e7955e0964e3915284461e6c46a9c0a467677bc00dd12506",
-      "requirements-dev.txt": "217691c3d468eefbd2e42afa4330c94190851b2351b4d71d54af68a308334377",
+      "requirements-dev.in": "62770b1485c72482e87253e1895d8c4edf81a3c1cc20645f8b8faf7e75a661e6",
+      "requirements-dev.txt": "fb10925ef3f2d1f5c93a38f66e54d45db3345c199bc3696a05d8a9192453d933",
       "requirements-rejection.in": "ee540e7ddf4991b84594d7211eaafb40e747cba0ed601144006b40ea43929da6",
       "requirements-rejection.txt": "ca01a0147461d84ebee5ca027c82b4f3c0b08b2d39ec8918719a36177763d316",
       "workflow-provenance.json": "e3ffaab70a21a153cabe325069438baf85d98debf0611ee4128d77d91dd136e6"
@@ -3853,7 +3853,7 @@
       "markdown-3.11.dist-info/METADATA": "84a4d674fdc3fc155d45301db416b52c4268e9d6def1a06e186c25472fbbbcb8",
       "mkdocstrings_python-2.0.9.dist-info/METADATA": "21b0c3ace932be1afc7e337273b1356e8e7efebb942192518132c6fe465a238b",
       "pip-26.2.1.dist-info/METADATA": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb",
-      "zizmor-1.32.0.dist-info/METADATA": "91f3701ab85d55e802e0862734a3445dbe0c38bb6444c9250d7b14bccc510d24",
+      "zizmor-1.33.1.dist-info/METADATA": "9349bbb12cafbe40cf642e56d21eb1dee420f817be9e165d952653c0aefea31a",
       "execnet-2.1.2.dist-info/METADATA": "7343015d62b2eaa1841ec06a7c7c132aeb482921f73ab6e0fd18331495684c61"
     }
   },
