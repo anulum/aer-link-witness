@@ -20,6 +20,7 @@ AER-LINK-WITNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/aer-link-witness)](https://api.reuse.software/info/github.com/anulum/aer-link-witness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17571/badge)](https://www.bestpractices.dev/projects/17571)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24981494.svg)](https://doi.org/10.5281/zenodo.24981494)
 
 AER Link Witness is being built to observe address-event links and routers under complete prior traffic schedules, locating loss, duplicate delivery, reorder, service delay and lack of progress. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed link-analysis package, traffic generator, public link-analysis command or qualified link report.
 
@@ -47,7 +48,7 @@ A report will retain the actual source, routing and adapter configuration, all p
 
 ## Documentation and support
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released package, traffic acquisition, independent instrument qualification, measured fabric result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released package, traffic acquisition, independent instrument qualification, measured fabric result or hosted service is claimed.
 
 ## Licence
 
