@@ -16,7 +16,7 @@ Repository identity, legal texts, architecture, governance, native documentation
 
 ## Capability milestones
 
-Bind actual source-owned encoder, router, priority queue and delay-tap behavior to complete independently interpreted adapters. Implement all six prior traffic schedules and full expected flow/load/repeat populations. Independently qualify the real generator, monitor, raw format and capture chain in simulation.
+Bind actual source-owned encoder, router, priority queue and delay-tap behaviour to complete independently interpreted adapters. Implement all six prior traffic schedules and full expected flow/load/repeat populations. Independently qualify the real generator, monitor, raw format and capture chain in simulation.
 
 Complete sequence accounting, censored service-delay and pending-work watchdog analysis must retain every failed or unavailable cell. Actual admitted capture then supports complete reports through installed shared evidence operations, independent consumers and Studio rendering. Physical claims require actual board, timebase, coverage and uncertainty evidence.
 

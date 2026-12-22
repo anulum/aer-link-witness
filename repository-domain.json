@@ -12,10 +12,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "AER-LINK-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "672c5c85d528b2be586e8466e392f04fc782c2b8df9d1f5ea0e74a71f82fd8e2",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "8759f06291de37f90c27ea570e712d532e87ba44fdfc25a371e91bea279b035b",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
