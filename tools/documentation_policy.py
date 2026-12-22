@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/aer-link-witness/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "9cabb3194acf09dbdd93aee5f6412651f32efda36c072c9b570cee5818b73989",
-    "tools/documentation_hooks.py": "72d5d32e09cb7b16b0b744c319f56284060e7e03b42be0e7012a8b72b0a266c4",
+    "mkdocs.yml": "b2bc1d474cf0a411eb815bc89837c28d3d94ea8eb6f7aa0baaf06ba2eeed2b7c",
+    "tools/documentation_hooks.py": "790b18bb72d6e51bf48e43323179285ffb93c5969ee6ee1dd36350271284d158",
     "CITATION.cff": "296c5aef32dac6e9c247cda4dce15a3c82c1dad975377102b9a7eb35280ec2d2",
     ".zenodo.json": "051c705d7ea1618dc6a534fbb422b7f36b2d5404ea76b2d2e55360a1a6bf7d67",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
