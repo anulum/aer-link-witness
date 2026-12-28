@@ -22,7 +22,7 @@ REPOSITORY_NAME = "AER-LINK-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/aer-link-witness"
-LOCK_SHA256 = "c15be27ac893247d9b71ca726efc5c8b0903e563e19588b09b3b64a5cf575c64"
+LOCK_SHA256 = "967a3fbc3f1a1aa98bd3a3e111c515c9abe44a8638ba954cabdced5f99ff92f1"
 MAX_INPUT_BYTES = 1_048_576
 
 
