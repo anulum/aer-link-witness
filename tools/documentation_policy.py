@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/aer-link-witness/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "b2bc1d474cf0a411eb815bc89837c28d3d94ea8eb6f7aa0baaf06ba2eeed2b7c",
-    "tools/documentation_hooks.py": "790b18bb72d6e51bf48e43323179285ffb93c5969ee6ee1dd36350271284d158",
+    "tools/documentation_hooks.py": "85726d094e3c2293d3d182d230b139396eabcf4b0d1473db3ec8cc10f7ef5383",
     "CITATION.cff": "296c5aef32dac6e9c247cda4dce15a3c82c1dad975377102b9a7eb35280ec2d2",
     ".zenodo.json": "051c705d7ea1618dc6a534fbb422b7f36b2d5404ea76b2d2e55360a1a6bf7d67",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
