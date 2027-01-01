@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # AER-LINK-WITNESS — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "AER-LINK-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/aer-link-witness"
-LOCK_SHA256 = "0dd7ee9a98648a8ae5912092e11f2b9c067cc3219fd95c01f47f4662910df2d8"
+LOCK_SHA256 = "11a925bc4493384211735b70758b1168403448745d218a93b7c0c005fe52362e"
 MAX_INPUT_BYTES = 1_048_576
 
 
